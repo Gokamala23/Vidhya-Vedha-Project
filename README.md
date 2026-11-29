@@ -1,7 +1,11 @@
 # Vidhya Vedha
 
-[![CI](https://github.com/guvvalakarthik/vidhyavedhaproject/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/guvvalakarthik/vidhyavedhaproject/actions/workflows/ci.yml)
-[![Production smoke](https://github.com/guvvalakarthik/vidhyavedhaproject/actions/workflows/production-smoke.yml/badge.svg?branch=main)](https://github.com/guvvalakarthik/vidhyavedhaproject/actions/workflows/production-smoke.yml)
+[![CI](https://github.com/Gokamala23/Vidhya-Vedha-Project/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Gokamala23/Vidhya-Vedha-Project/actions/workflows/ci.yml)
+[![Production smoke](https://github.com/Gokamala23/Vidhya-Vedha-Project/actions/workflows/production-smoke.yml/badge.svg?branch=main)](https://github.com/Gokamala23/Vidhya-Vedha-Project/actions/workflows/production-smoke.yml)
+
+## Maintainer
+
+Maintained by [@Gokamala23](https://github.com/Gokamala23).
 
 Vidhya Vedha is a full-stack civic and local-services platform for rural communities. The current rebuild is moving the product from generic request forms toward task-specific journeys such as appointment scheduling, assisted government-service handoffs, bookings, dispatch, and status tracking.
 
